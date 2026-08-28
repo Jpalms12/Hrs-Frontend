@@ -1,0 +1,32 @@
+{
+  "name": "hr-dashboard",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "server": "node server/index.js",
+    "dev:full": "concurrently \"npm run server\" \"npm run dev\"",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-icons": "^5.5.0",
+    "react-router-dom": "^7.0.0",
+    "recharts": "^2.15.3"
+    ,"bcryptjs": "^2.4.3"
+    ,"cors": "^2.8.5"
+    ,"dotenv": "^16.4.7"
+    ,"express": "^4.21.2"
+    ,"mssql": "^11.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.0",  
+    "vite": "^7.0.0",
+    "concurrently": "^9.1.2"
+  }
+}
